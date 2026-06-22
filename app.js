@@ -22,7 +22,7 @@ let timerTime = 0;
 
 // === 설정 (수정 가능한 부분) ===
 const CONFIG = {
-  textOverlayPath: 'text-overlay.png',  // PNG 파일 경로
+    // PNG 파일 경로
   timerSoundPath: 'Timeline 1.m4a',    // 오디오 파일 경로
   fadeInDuration: 500,                   // 페이드인 시간 (ms)
   
